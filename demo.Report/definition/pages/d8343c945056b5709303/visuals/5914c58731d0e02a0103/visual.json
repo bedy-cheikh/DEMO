@@ -1,0 +1,198 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "5914c58731d0e02a0103",
+  "position": {
+    "x": 10,
+    "y": 0,
+    "z": 0,
+    "height": 280,
+    "width": 280,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "SalesLT SalesOrderDetail"
+                        }
+                      },
+                      "Property": "OrderQty"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(SalesLT SalesOrderDetail.OrderQty)",
+              "nativeQueryRef": "Sum of OrderQty"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SalesLT SalesOrderDetail"
+                    }
+                  },
+                  "Property": "ProductID"
+                }
+              },
+              "queryRef": "SalesLT SalesOrderDetail.ProductID",
+              "nativeQueryRef": "ProductID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SalesLT SalesOrderDetail"
+                    }
+                  },
+                  "Property": "rowguid"
+                }
+              },
+              "queryRef": "SalesLT SalesOrderDetail.rowguid",
+              "nativeQueryRef": "rowguid"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "SalesLT SalesOrderDetail"
+                        }
+                      },
+                      "Property": "SalesOrderDetailID"
+                    }
+                  },
+                  "Function": 5
+                }
+              },
+              "queryRef": "CountNonNull(SalesLT SalesOrderDetail.SalesOrderDetailID)",
+              "nativeQueryRef": "Count of SalesOrderDetailID"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "SalesLT SalesOrderDetail"
+                        }
+                      },
+                      "Property": "SalesOrderID"
+                    }
+                  },
+                  "Function": 5
+                }
+              },
+              "queryRef": "CountNonNull(SalesLT SalesOrderDetail.SalesOrderID)",
+              "nativeQueryRef": "Count of SalesOrderID"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "1513ada0ab804db00957",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "SalesLT SalesOrderDetail"
+                  }
+                },
+                "Property": "OrderQty"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7542df9b56a3c11951ab",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "SalesLT SalesOrderDetail"
+              }
+            },
+            "Property": "ProductID"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "bb7a562b76e9c2da9036",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "SalesLT SalesOrderDetail"
+              }
+            },
+            "Property": "rowguid"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "60e4608e7903d7719790",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "SalesLT SalesOrderDetail"
+                  }
+                },
+                "Property": "SalesOrderDetailID"
+              }
+            },
+            "Function": 5
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "bfa156e95017b08571ad",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "SalesLT SalesOrderDetail"
+                  }
+                },
+                "Property": "SalesOrderID"
+              }
+            },
+            "Function": 5
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
