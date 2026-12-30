@@ -1,0 +1,340 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "ceda1f6fbe63bbc06701",
+  "position": {
+    "x": 9.6055210305030236,
+    "y": 289.53784820516256,
+    "z": 1,
+    "height": 343.05432251796515,
+    "width": 1127.9626124390693,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SalesLT ProductModel"
+                    }
+                  },
+                  "Property": "ProductModelID"
+                }
+              },
+              "queryRef": "SalesLT ProductModel.ProductModelID",
+              "nativeQueryRef": "ProductModelID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SalesLT ProductModel"
+                    }
+                  },
+                  "Property": "rowguid"
+                }
+              },
+              "queryRef": "SalesLT ProductModel.rowguid",
+              "nativeQueryRef": "rowguid"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SalesLT ProductModel"
+                    }
+                  },
+                  "Property": "Name"
+                }
+              },
+              "queryRef": "SalesLT ProductModel.Name",
+              "nativeQueryRef": "Name"
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "SalesLT ProductModel"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "ModifiedDate"
+                        }
+                      },
+                      "Hierarchy": "Hiérarchie de dates"
+                    }
+                  },
+                  "Level": "Année"
+                }
+              },
+              "queryRef": "SalesLT ProductModel.ModifiedDate.Variation.Hiérarchie de dates.Année",
+              "nativeQueryRef": "ModifiedDate Année"
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "SalesLT ProductModel"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "ModifiedDate"
+                        }
+                      },
+                      "Hierarchy": "Hiérarchie de dates"
+                    }
+                  },
+                  "Level": "Trimestre"
+                }
+              },
+              "queryRef": "SalesLT ProductModel.ModifiedDate.Variation.Hiérarchie de dates.Trimestre",
+              "nativeQueryRef": "ModifiedDate Trimestre"
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "SalesLT ProductModel"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "ModifiedDate"
+                        }
+                      },
+                      "Hierarchy": "Hiérarchie de dates"
+                    }
+                  },
+                  "Level": "Mois"
+                }
+              },
+              "queryRef": "SalesLT ProductModel.ModifiedDate.Variation.Hiérarchie de dates.Mois",
+              "nativeQueryRef": "ModifiedDate Mois"
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "SalesLT ProductModel"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "ModifiedDate"
+                        }
+                      },
+                      "Hierarchy": "Hiérarchie de dates"
+                    }
+                  },
+                  "Level": "Jour"
+                }
+              },
+              "queryRef": "SalesLT ProductModel.ModifiedDate.Variation.Hiérarchie de dates.Jour",
+              "nativeQueryRef": "ModifiedDate Jour"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SalesLT ProductModel"
+                    }
+                  },
+                  "Property": "CatalogDescription"
+                }
+              },
+              "queryRef": "SalesLT ProductModel.CatalogDescription",
+              "nativeQueryRef": "CatalogDescription"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f6cd942b6c8040560714",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "SalesLT ProductModel"
+              }
+            },
+            "Property": "ProductModelID"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "042aedbb72eaa6525569",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "SalesLT ProductModel"
+              }
+            },
+            "Property": "rowguid"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "fff370114a045c054299",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "SalesLT ProductModel"
+              }
+            },
+            "Property": "Name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "f011de77000aa866b107",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "PropertyVariationSource": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "SalesLT ProductModel"
+                      }
+                    },
+                    "Name": "Variation",
+                    "Property": "ModifiedDate"
+                  }
+                },
+                "Hierarchy": "Hiérarchie de dates"
+              }
+            },
+            "Level": "Année"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "6c632bcd8708b20a0ed2",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "PropertyVariationSource": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "SalesLT ProductModel"
+                      }
+                    },
+                    "Name": "Variation",
+                    "Property": "ModifiedDate"
+                  }
+                },
+                "Hierarchy": "Hiérarchie de dates"
+              }
+            },
+            "Level": "Trimestre"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "b82aa15960a1d5313899",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "PropertyVariationSource": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "SalesLT ProductModel"
+                      }
+                    },
+                    "Name": "Variation",
+                    "Property": "ModifiedDate"
+                  }
+                },
+                "Hierarchy": "Hiérarchie de dates"
+              }
+            },
+            "Level": "Mois"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "d111cba1d8098d2866a2",
+        "field": {
+          "HierarchyLevel": {
+            "Expression": {
+              "Hierarchy": {
+                "Expression": {
+                  "PropertyVariationSource": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "SalesLT ProductModel"
+                      }
+                    },
+                    "Name": "Variation",
+                    "Property": "ModifiedDate"
+                  }
+                },
+                "Hierarchy": "Hiérarchie de dates"
+              }
+            },
+            "Level": "Jour"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "5f24e137a12a957ca407",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "SalesLT ProductModel"
+              }
+            },
+            "Property": "CatalogDescription"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}
